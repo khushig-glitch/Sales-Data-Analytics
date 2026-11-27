@@ -168,16 +168,16 @@ The main transaction table contains sales records with fields such as:
 
 The dashboard is designed to help answer questions such as:
 
-- Which cities generate the highest net sales?
-- Which products contribute the most to revenue?
-- Which products have the highest and lowest profitability?
-- Which products sell the highest number of units?
-- Which promotion categories offer the largest discounts?
-- How do sales change over time?
-- How strongly are profit and net sales related?
-- How does business performance differ between two selected periods?
-- Which individual transactions contribute to overall sales and profit?
 
+Gross sales	₹129.5M
+Discounts given	₹7.2M (5.5% of gross)
+Net sales	₹122.3M
+Profit	₹12.2M
+Electronics' share of net sales	73.7%, from only 16% of orders
+Top cities	Bhopal ₹15.4M, Kanpur ₹14.1M, Indore ₹13.4M
+Bottom city	Bangalore ₹1.5M
+Orders with no promotion	79.5%
+Sales by year	2020 ₹31.4M · 2021 ₹30.0M · 2022 ₹28.6M · 2023 ₹32.3M
 ---
 
 ## 🛠️ Tools Used
